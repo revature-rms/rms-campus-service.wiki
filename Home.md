@@ -33,7 +33,7 @@ Instructions for booting the rms-campus-service using Git Bash:
 ```
 # Documentation
 To view auto-generated documentation on this service, boot up
-documentation-service using mvn spring-boot:run and access the endpoint:
+documentation-service using `mvn spring-boot:run` and access the endpoint:
 http://localhost:9093/swagger-ui.html
 This endpoint will provide details of all endpoints in the rms-employee-service 
 repository, as well as what data is expected to be passed into them.
